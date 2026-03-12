@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>untuk kamu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Audio dengan multiple source biar aman -->
+    <audio id="bg-music" loop preload="auto">
+        <source src="yours.mp3" type="audio/mpeg">
+        <source src="yours.ogg" type="audio/ogg">
+    </audio>
+
+    <!-- Opening Screen -->
+    <div id="opening-screen" class="screen active">
+        <div class="opening-content">
+            <h1 class="fade-in">Hai kamuu.</h1>
+            <p class="fade-in delay-1">Aku cuma mau bilang sesuatu.</p>
+            <button id="open-btn" class="btn fade-in delay-2">
+                klik sini sayang
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Screen -->
+    <div id="main-screen" class="screen">
+        <div class="main-content">
+            <h2 class="section-title">kenapa aku sayang sama kamu?</h2>
+            
+            <div class="list-container" id="list-container">
+                <!-- Diisi JavaScript -->
+            </div>
+            
+            <button id="next-btn" class="btn next-btn hidden">
+                lanjut
+            </button>
+        </div>
+    </div>
+
+    <!-- Ending Screen -->
+    <div id="ending-screen" class="screen">
+        <div class="ending-content">
+            <p class="ending-line1 fade-in">intinya satu sih.</p>
+            <p class="ending-line2 fade-in delay-1">aku sayang</p>
+            <p class="ending-line3 fade-in delay-2">kamu</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
